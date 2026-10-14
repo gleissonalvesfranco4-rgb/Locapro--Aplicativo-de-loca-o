@@ -1,0 +1,21 @@
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+
+# Banco de dados local
+locapro.db
+locapro.db-journal
+locapro.db-wal
+locapro.db-shm
+
+# Configurações locais de backup
+backup_config.json
+backup_estado.json
+
+# Contratos PDF gerados localmente
+contrato_*.pdf
+
+# Ambiente virtual e configurações
+.env
+.venv/
+venv/
